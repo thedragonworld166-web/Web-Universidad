@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal de Admisiones 2026. Únete a una institución líder con 95% de empleabilidad, investigación de vanguardia y convenios globales. Inicia tu proceso de admisión hoy.">
+  <title>Universidad del Futuro - Admisiones e Innovación Académica</title>
+  <!-- Google Fonts: Outfit (headings) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Local stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Skip to Main Content Link for Accessibility -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- Header Section (Double Level Navigation) -->
+  <header class="site-header">
+    <!-- Level 1: Utility Navigation (Barra Auxiliar Superior) -->
+    <div class="utility-bar">
+      <div class="container utility-container">
+        <div class="utility-roles">
+          <a href="#" class="role-link">Futuros Estudiantes</a>
+          <a href="#" class="role-link">Estudiantes Actuales</a>
+          <a href="#" class="role-link">Profesores y Personal</a>
+          <a href="#" class="role-link">Egresados / Alumni</a>
+        </div>
+        <div class="utility-actions">
+          <!-- Language Selector -->
+          <div class="lang-selector">
+            <button class="lang-btn" aria-haspopup="true" aria-expanded="false" id="lang-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>ES</span>
+            </button>
+            <div class="lang-dropdown" aria-labelledby="lang-btn">
+              <a href="#" class="lang-option active">Español (ES)</a>
+              <a href="#" class="lang-option">English (EN)</a>
+            </div>
+          </div>
+          <!-- Predictive Search -->
+          <div class="predictive-search">
+            <div class="search-box-wrapper">
+              <input type="text" id="search-input" placeholder="Buscar programas, becas..." aria-label="Buscador predictivo">
+              <button class="search-btn" aria-label="Buscar">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </button>
+            </div>
+            <div class="search-results-panel" id="search-results">
+              <!-- JS will populate search suggestions here -->
+            </div>
+          </div>
+          <a href="#admission-form-section" class="btn btn-secondary btn-sm nav-apply-btn">Postularse</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Level 2: Main Navigation & Mega Menu -->
+    <div class="main-navbar">
+      <div class="container main-navbar-container">
+        <!-- Logo -->
+        <a href="#" class="logo-container" aria-label="Página de inicio de la Universidad del Futuro">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-title">UNIVERSIDAD</span>
+            <span class="logo-subtitle">DEL FUTURO</span>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Menu principal">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+
+        <!-- Primary Navigation -->
+        <nav id="primary-navigation" class="primary-navigation">
+          <ul class="nav-menu">
+            <!-- Mega Menu Category 1 -->
+            <li class="nav-item has-megamenu">
+              <button class="nav-trigger" aria-expanded="false" aria-controls="mega-academics">
+                Oferta Académica
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="mega-academics" class="mega-menu">
+                <div class="container mega-menu-grid">
+                  <div class="mega-column mega-featured">
+                    <span class="mega-label">Destacado</span>
+                    <div class="featured-card">
+                      <div class="featured-card-badge">NUEVO</div>
+                      <h3>Ingeniería en Inteligencia Artificial</h3>
+                      <p>Diseña el mañana y domina los modelos generativos avanzados en nuestro nuevo plan curricular de 2026.</p>
+                      <a href="#programs-section" class="featured-card-link">Ver plan de estudio →</a>
+                    </div>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Pregrados</span>
+                    <ul class="mega-links">
+                      <li><a href="#programs-section" data-filter="Ingeniería">Ingeniería en IA & Computación</a></li>
+                      <li><a href="#programs-section" data-filter="Negocios">Administración de Negocios Globales</a></li>
+                      <li><a href="#programs-section" data-filter="Diseño">Diseño y Tecnologías Digitales</a></li>
+                      <li><a href="#programs-section" data-filter="Ingeniería">Biotecnología y Salud</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Postgrados</span>
+                    <ul class="mega-links">
+                      <li><a href="#programs-section" data-filter="Postgrado">Maestría en Data Science</a></li>
+                      <li><a href="#programs-section" data-filter="Postgrado">MBA en Innovación y Tecnología</a></li>
+                      <li><a href="#programs-section" data-filter="Postgrado">Doctorado en Computación Avanzada</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Educación Continua</span>
+                    <ul class="mega-links">
+                      <li><a href="#programs-section" data-filter="Continua">Bootcamp de Desarrollo Full Stack</a></li>
+                      <li><a href="#programs-section" data-filter="Continua">Certificación en Ciberseguridad</a></li>
+                      <li><a href="#programs-section" data-filter="Continua">Curso de Dirección de Proyectos Ágiles</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Mega Menu Category 2 -->
+            <li class="nav-item has-megamenu">
+              <button class="nav-trigger" aria-expanded="false" aria-controls="mega-admissions">
+                Admisiones y Ayuda
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="mega-admissions" class="mega-menu">
+                <div class="container mega-menu-grid">
+                  <div class="mega-column">
+                    <span class="mega-title">Proceso de Ingreso</span>
+                    <ul class="mega-links">
+                      <li><a href="#timeline-section">Guía de Admisiones 2026</a></li>
+                      <li><a href="#timeline-section">Fechas Límite de Inscripción</a></li>
+                      <li><a href="#admission-form-section">Iniciar Solicitud en Línea</a></li>
+                      <li><a href="#">Requisitos para Extranjeros</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Costos y Financiamiento</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Costos de Matrícula y Aranceles</a></li>
+                      <li><a href="#">Calculadora de Ayuda Financiera</a></li>
+                      <li><a href="#">Becas de Excelencia y Apoyos</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Atención al Candidato</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Programar una Cita Asesorada</a></li>
+                      <li><a href="#">Preguntas Frecuentes (FAQ)</a></li>
+                      <li><a href="#">Sesiones Informativas Virtuales</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Mega Menu Category 3 -->
+            <li class="nav-item has-megamenu">
+              <button class="nav-trigger" aria-expanded="false" aria-controls="mega-research">
+                Investigación
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="mega-research" class="mega-menu">
+                <div class="container mega-menu-grid">
+                  <div class="mega-column">
+                    <span class="mega-title">Ecosistema de Innovación</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Laboratorios e Institutos de Investigación</a></li>
+                      <li><a href="#">Publicaciones Científicas Indexadas</a></li>
+                      <li><a href="#">Proyectos Financiados & Patentes</a></li>
+                      <li><a href="#">Becas de Investigación Doctoral</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Áreas de Enfoque</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Inteligencia Artificial y Ética</a></li>
+                      <li><a href="#">Transición Energética y Sostenibilidad</a></li>
+                      <li><a href="#">Biotecnología Molecular Aplicada</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Mega Menu Category 4 -->
+            <li class="nav-item has-megamenu">
+              <button class="nav-trigger" aria-expanded="false" aria-controls="mega-campus">
+                Vida Universitaria
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="mega-campus" class="mega-menu">
+                <div class="container mega-menu-grid">
+                  <div class="mega-column">
+                    <span class="mega-title">El Campus Inteligente</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Recorrido Virtual 3D y Mapas</a></li>
+                      <li><a href="#">Residencias Universitarias Modernas</a></li>
+                      <li><a href="#">Bibliotecas Digitales y Espacios Co-working</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Actividades & Bienestar</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Deportes de Alto Rendimiento y Clubes</a></li>
+                      <li><a href="#">Servicios de Apoyo y Salud Mental</a></li>
+                      <li><a href="#">Actividades Culturales y Artísticas</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- Mega Menu Category 5 -->
+            <li class="nav-item has-megamenu">
+              <button class="nav-trigger" aria-expanded="false" aria-controls="mega-about">
+                Nosotros
+                <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="mega-about" class="mega-menu">
+                <div class="container mega-menu-grid">
+                  <div class="mega-column">
+                    <span class="mega-title">Nuestra Identidad</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Misión, Visión y Valores</a></li>
+                      <li><a href="#">Autoridades y Directorio</a></li>
+                      <li><a href="#">Historia y Hitos de Innovación</a></li>
+                    </ul>
+                  </div>
+                  <div class="mega-column">
+                    <span class="mega-title">Comunicación</span>
+                    <ul class="mega-links">
+                      <li><a href="#">Noticias Oficiales del Campus</a></li>
+                      <li><a href="#">Calendario de Eventos Abiertos</a></li>
+                      <li><a href="#">Contacto de Prensa e Institucional</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="main-content">
+
+    <!-- Section 1: Hero Section (Captura de Atención) -->
+    <section class="hero-section" aria-label="Presentación de Admisiones 2026">
+      <div class="hero-overlay"></div>
+      
+      <!-- Video / High-Quality Visual Background Mock -->
+      <div class="hero-bg-visual">
+        <!-- Generaremos una composición visual dinámica y abstracta en CSS, pero se deja estructurado el contenedor por si se añade un recurso de vídeo real -->
+        <div class="hero-gradient-motion"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge"> Admisiones Abiertas — Periodo Académico 2026</div>
+          <h1 class="hero-title">Lidera el Futuro con Educación de Vanguardia</h1>
+          <p class="hero-subtitle">Únete a una comunidad de pensadores inquietos, tecnólogos visionarios y líderes éticos decididos a rediseñar los límites del conocimiento global.</p>
+          <div class="hero-actions">
+            <a href="#admission-form-section" class="btn btn-primary btn-lg">Iniciar Postulación 2026</a>
+            <a href="#programs-section" class="btn btn-outline btn-lg">Explorar Programas</a>
+          </div>
+        </div>
+        <div class="hero-visual-card">
+          <!-- Tarjeta visual abstracta interactiva en 3D simulada -->
+          <div class="interactive-glass-card">
+            <div class="card-glow"></div>
+            <div class="card-inner">
+              <span class="card-category">Destacado</span>
+              <h4>Beca a la Excelencia Tecnológica</h4>
+              <p>Postula antes del 15 de Octubre de 2026 y obtén hasta el 80% de financiamiento de matrícula.</p>
+              <div class="card-meta">
+                <span class="badge-tag">80% Financiado</span>
+                <span class="badge-tag">Cupos Limitados</span>
+              </div>
+              <a href="#admission-form-section" class="card-action-btn">Postular ahora</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Barra de Social Proof (Validación Cuantitativa) -->
+    <section class="social-proof-section" aria-label="Logros y reconocimientos">
+      <div class="container">
+        <div class="social-proof-grid">
+          <div class="stat-card" data-counter="95">
+            <span class="stat-number"><span class="counter-value">0</span>%</span>
+            <span class="stat-label">Tasa de Empleabilidad a Egresados</span>
+          </div>
+          <div class="stat-card" data-counter="150">
+            <span class="stat-number">+<span class="counter-value">0</span></span>
+            <span class="stat-label">Convenios de Intercambio Global</span>
+          </div>
+          <div class="stat-card" data-counter="10">
+            <span class="stat-number">Top <span class="counter-value">0</span></span>
+            <span class="stat-label">En Investigación e Innovación Regional</span>
+          </div>
+          <div class="stat-card" data-counter="25">
+            <span class="stat-number">+<span class="counter-value">0</span>k</span>
+            <span class="stat-label">Egresados Liderando en la Industria</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Grid Interactivo de Programas -->
+    <section id="programs-section" class="programs-section" aria-label="Programas académicos disponibles">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Elige tu Ruta de Impacto</h2>
+          <p class="section-subtitle">Filtra entre nuestra oferta de grado, posgrado y certificaciones de educación continua diseñadas para el mercado global.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-controls" role="tablist" aria-label="Filtro de programas">
+          <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">Todos los Programas</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Ingeniería">Ingeniería & Tecnología</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Negocios">Negocios & Innovación</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Diseño">Diseño & Medios</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Postgrado">Postgrados</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="Continua">Educación Continua</button>
+        </div>
+
+        <!-- Program Grid -->
+        <div class="programs-grid" id="programs-grid">
+          <!-- Card 1 -->
+          <article class="program-card" data-category="Ingeniería">
+            <div class="program-img-wrapper">
+              <!-- Beautiful abstract SVG decorative graphic pattern for program background -->
+              <div class="program-placeholder-img img-pattern-1">
+                <svg viewBox="0 0 100 100" class="card-bg-pattern"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/><path d="M10 50h80M50 10v80" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/></svg>
+              </div>
+              <span class="program-badge">Ingeniería & Tecnología</span>
+            </div>
+            <div class="program-content">
+              <h3>Ingeniería en Inteligencia Artificial</h3>
+              <p>Domina algoritmos de Machine Learning, visión computacional y modelos generativos para crear soluciones del mundo real.</p>
+              <div class="program-meta">
+                <span><strong>Duración:</strong> 4 años (8 Semestres)</span>
+                <span><strong>Modalidad:</strong> Presencial Híbrido</span>
+              </div>
+              <a href="#admission-form-section" class="btn-card-action">Solicitar Información</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="program-card" data-category="Negocios">
+            <div class="program-img-wrapper">
+              <div class="program-placeholder-img img-pattern-2">
+                <svg viewBox="0 0 100 100" class="card-bg-pattern"><rect x="15" y="15" width="70" height="70" rx="8" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/><circle cx="50" cy="50" r="20" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/></svg>
+              </div>
+              <span class="program-badge">Negocios & Innovación</span>
+            </div>
+            <div class="program-content">
+              <h3>Administración de Negocios Globales</h3>
+              <p>Desarrolla habilidades directivas globales, estrategias de innovación exponencial y ecosistemas de emprendimiento internacional.</p>
+              <div class="program-meta">
+                <span><strong>Duración:</strong> 4 años (8 Semestres)</span>
+                <span><strong>Modalidad:</strong> Presencial</span>
+              </div>
+              <a href="#admission-form-section" class="btn-card-action">Solicitar Información</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="program-card" data-category="Diseño">
+            <div class="program-img-wrapper">
+              <div class="program-placeholder-img img-pattern-3">
+                <svg viewBox="0 0 100 100" class="card-bg-pattern"><path d="M20 20h60v60H20zM50 20v60" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/><circle cx="50" cy="50" r="15" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/></svg>
+              </div>
+              <span class="program-badge">Diseño & Medios</span>
+            </div>
+            <div class="program-content">
+              <h3>Diseño y Tecnologías Digitales</h3>
+              <p>Combina UX/UI, modelado 3D interactivo y producción digital con un enfoque centrado en la interacción humana moderna.</p>
+              <div class="program-meta">
+                <span><strong>Duración:</strong> 3.5 años (7 Semestres)</span>
+                <span><strong>Modalidad:</strong> Híbrido</span>
+              </div>
+              <a href="#admission-form-section" class="btn-card-action">Solicitar Información</a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="program-card" data-category="Postgrado">
+            <div class="program-img-wrapper">
+              <div class="program-placeholder-img img-pattern-4">
+                <svg viewBox="0 0 100 100" class="card-bg-pattern"><polygon points="50,15 85,75 15,75" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/><circle cx="50" cy="55" r="10" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/></svg>
+              </div>
+              <span class="program-badge">Postgrados</span>
+            </div>
+            <div class="program-content">
+              <h3>Maestría en Data Science</h3>
+              <p>Adquiere capacidades avanzadas en analítica predictiva, computación en la nube y modelado estadístico para alta dirección.</p>
+              <div class="program-meta">
+                <span><strong>Duración:</strong> 1.5 años (3 Ciclos)</span>
+                <span><strong>Modalidad:</strong> Online Síncrono</span>
+              </div>
+              <a href="#admission-form-section" class="btn-card-action">Solicitar Información</a>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="program-card" data-category="Postgrado">
+            <div class="program-img-wrapper">
+              <div class="program-placeholder-img img-pattern-5">
+                <svg viewBox="0 0 100 100" class="card-bg-pattern"><path d="M30 20c0 10 10 20 20 20s20-10 20-20M30 80c0-10 10-20 20-20s20 10 20 20" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/><line x1="50" y1="40" x2="50" y2="60" stroke="rgba(255,255,255,0.15)" stroke-width="2"/></svg>
+              </div>
+              <span class="program-badge">Postgrados</span>
+            </div>
+            <div class="program-content">
+              <h3>MBA en Innovación y Tecnología</h3>
+              <p>Lidera el cambio empresarial gestionando la transformación digital, ciberseguridad corporativa y finanzas exponenciales.</p>
+              <div class="program-meta">
+                <span><strong>Duración:</strong> 2 años (4 Semestres)</span>
+                <span><strong>Modalidad:</strong> Presencial / Híbrido</span>
+              </div>
+              <a href="#admission-form-section" class="btn-card-action">Solicitar Información</a>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="program-card" data-category="Continua">
+            <div class="program-img-wrapper">
+              <div class="program-placeholder-img img-pattern-6">
+                <svg viewBox="0 0 100 100" class="card-bg-pattern"><circle cx="50" cy="50" r="30" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2"/><path d="M25 50h50" stroke="rgba(255,255,255,0.15)" stroke-width="2"/></svg>
+              </div>
+              <span class="program-badge">Educación Continua</span>
+            </div>
+            <div class="program-content">
+              <h3>Bootcamp Desarrollo Web Full Stack</h3>
+              <p>De cero a desarrollador profesional en 6 meses con React, Node.js y despliegues automáticos en la nube.</p>
+              <div class="program-meta">
+                <span><strong>Duración:</strong> 6 Meses (Intensivo)</span>
+                <span><strong>Modalidad:</strong> Online Remoto</span>
+              </div>
+              <a href="#admission-form-section" class="btn-card-action">Solicitar Información</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Propuesta de Valor y Diferenciales -->
+    <section class="value-proposition-section" aria-label="Ventajas competitivas de la institución">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title text-light">Por Qué Elegir la Universidad del Futuro</h2>
+          <p class="section-subtitle text-light-gray">Un ecosistema diseñado para formar profesionales listos para liderar frente al cambio global.</p>
+        </div>
+
+        <div class="value-grid">
+          <!-- Valor 1 -->
+          <div class="value-card">
+            <div class="value-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 20h20M5 17V8a7 7 0 0 1 14 0v9M9 17v-4a3 3 0 0 1 6 0v4"/>
+              </svg>
+            </div>
+            <h3>Laboratorios Avanzados</h3>
+            <p>Accede a instalaciones de primer nivel equipadas con supercómputo GPU, kits de VR avanzada y laboratorios húmedos de biotecnología.</p>
+          </div>
+
+          <!-- Valor 2 -->
+          <div class="value-card">
+            <div class="value-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Claustro Docente Industrial</h3>
+            <p>Aprende de investigadores PhD de prestigio internacional y profesionales que actualmente lideran en empresas globales líderes.</p>
+          </div>
+
+          <!-- Valor 3 -->
+          <div class="value-card">
+            <div class="value-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3>Alianzas Estratégicas</h3>
+            <p>Programas integrados con multinacionales tecnológicas de primer nivel, lo que permite pasantías garantizadas y reclutamiento temprano.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Línea de Tiempo del Proceso de Admisión -->
+    <section id="timeline-section" class="timeline-section" aria-label="Línea de tiempo de admisiones">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Tu Camino Hacia el Éxito</h2>
+          <p class="section-subtitle">El proceso de admisión es rápido, transparente y digitalizado. Conoce las 3 etapas para unirte a nosotros.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Step 1 -->
+          <div class="timeline-item">
+            <div class="timeline-badge">1</div>
+            <div class="timeline-content">
+              <h3>Formulario de Inscripción en Línea</h3>
+              <p>Completa el formulario digital al final de esta página especificando tu programa de interés. Recibirás acceso prioritario instantáneo a nuestro portal de admisiones.</p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="timeline-item">
+            <div class="timeline-badge">2</div>
+            <div class="timeline-content">
+              <h3>Carga de Documentación Académica</h3>
+              <p>Sube tu historial de calificaciones de secundaria o universidad previa, tu identificación nacional o pasaporte y una declaración personal de motivación en formato digital (PDF).</p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="timeline-item">
+            <div class="timeline-badge">3</div>
+            <div class="timeline-content">
+              <h3>Entrevista Virtual y Evaluación</h3>
+              <p>Programa una sesión interactiva en línea de 20 minutos con uno de nuestros directores académicos para evaluar tu perfil, metas y resolver todas tus dudas sobre becas y planes de estudio.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Carrusel de Testimoniales Reales -->
+    <section class="testimonials-section" aria-label="Testimonios de egresados">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Inspiración Que Trasciende</h2>
+          <p class="section-subtitle">Descubre cómo la experiencia en nuestra institución impulsó la trayectoria internacional de nuestros egresados.</p>
+        </div>
+
+        <!-- Carousel Container -->
+        <div class="carousel-container">
+          <div class="carousel-track-wrapper">
+            <div class="carousel-track" id="testimonial-track">
+              <!-- Slide 1 -->
+              <div class="carousel-slide" aria-roledescription="diapositiva" aria-label="Testimonio 1 de 3">
+                <div class="testimonial-card">
+                  <div class="testimonial-quote">
+                    <svg viewBox="0 0 24 24" class="quote-icon"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" fill="currentColor"/></svg>
+                    <p>La formación interdisciplinaria que recibí en la carrera de IA me permitió no solo programar modelos, sino liderar la integración ética de estas herramientas a nivel corporativo en Europa.</p>
+                  </div>
+                  <div class="testimonial-author">
+                    <div class="author-avatar av-1">SA</div>
+                    <div class="author-info">
+                      <span class="author-name">Sofía Alarcón</span>
+                      <span class="author-role">Ingeniera en IA y Computación - Graduada en 2024</span>
+                      <span class="author-company">Machine Learning Engineer en **DeepMind**</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="carousel-slide" aria-roledescription="diapositiva" aria-label="Testimonio 2 de 3">
+                <div class="testimonial-card">
+                  <div class="testimonial-quote">
+                    <svg viewBox="0 0 24 24" class="quote-icon"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" fill="currentColor"/></svg>
+                    <p>La cultura de innovación abierta del campus fomentó mi mentalidad de startup. Lanzar mi primer emprendimiento Fintech fue posible gracias al programa de mentores del MBA.</p>
+                  </div>
+                  <div class="testimonial-author">
+                    <div class="author-avatar av-2">MM</div>
+                    <div class="author-info">
+                      <span class="author-name">Mateo Mendoza</span>
+                      <span class="author-role">MBA en Innovación - Graduado en 2023</span>
+                      <span class="author-company">Co-fundador de **PayVanguard**</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="carousel-slide" aria-roledescription="diapositiva" aria-label="Testimonio 3 de 3">
+                <div class="testimonial-card">
+                  <div class="testimonial-quote">
+                    <svg viewBox="0 0 24 24" class="quote-icon"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z" fill="currentColor"/></svg>
+                    <p>Combina tecnología moderna con diseño de experiencia de usuario. Las herramientas de UX/UI aprendidas en el pregrado me posicionaron con ventaja competitiva en Silicon Valley.</p>
+                  </div>
+                  <div class="testimonial-author">
+                    <div class="author-avatar av-3">VP</div>
+                    <div class="author-info">
+                      <span class="author-name">Valeria Paredes</span>
+                      <span class="author-role">Diseño y Tecnologías Digitales - Graduada en 2025</span>
+                      <span class="author-company">Product Designer en **Google**</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <button class="carousel-control prev" aria-label="Diapositiva anterior" id="prev-slide-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="carousel-control next" aria-label="Siguiente diapositiva" id="next-slide-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+
+          <!-- Carousel Indicators -->
+          <div class="carousel-indicators" id="carousel-indicators-container">
+            <button class="indicator active" aria-label="Ir a diapositiva 1" data-slide="0" aria-selected="true"></button>
+            <button class="indicator" aria-label="Ir a diapositiva 2" data-slide="1" aria-selected="false"></button>
+            <button class="indicator" aria-label="Ir a diapositiva 3" data-slide="2" aria-selected="false"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Formulario de Captura de Datos (Lead Generation) -->
+    <section id="admission-form-section" class="form-section" aria-label="Solicitud de admisión">
+      <div class="container container-sm">
+        <div class="form-card-wrapper">
+          <div class="form-header text-center">
+            <h2 class="form-title">Inicia Tu Postulación Hoy</h2>
+            <p class="form-subtitle">Ingresa tus datos a continuación. Un asesor académico se comunicará contigo en menos de 24 horas hábiles.</p>
+          </div>
+
+          <form id="admission-lead-form" class="admission-lead-form" novalidate>
+            <!-- Name Input -->
+            <div class="form-group">
+              <input type="text" id="lead-name" class="form-control" placeholder=" " required minlength="4">
+              <label for="lead-name" class="floating-label">Nombre Completo</label>
+              <div class="invalid-feedback" id="name-error">El nombre debe contener al menos 4 letras.</div>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+              <input type="email" id="lead-email" class="form-control" placeholder=" " required>
+              <label for="lead-email" class="floating-label">Correo Electrónico</label>
+              <div class="invalid-feedback" id="email-error">Ingresa un correo electrónico válido.</div>
+            </div>
+
+            <!-- Phone Input -->
+            <div class="form-group">
+              <input type="tel" id="lead-phone" class="form-control" placeholder=" " required pattern="^[0-9+() \-]{8,15}$">
+              <label for="lead-phone" class="floating-label">Número Telefónico</label>
+              <div class="invalid-feedback" id="phone-error">Ingresa un número de contacto válido (8 a 15 caracteres).</div>
+            </div>
+
+            <!-- Program Selector -->
+            <div class="form-group">
+              <select id="lead-program" class="form-control select-control" required>
+                <option value="" disabled selected hidden></option>
+                <option value="Ingeniería en Inteligencia Artificial">Ingeniería en Inteligencia Artificial</option>
+                <option value="Administración de Negocios Globales">Administración de Negocios Globales</option>
+                <option value="Diseño y Tecnologías Digitales">Diseño y Tecnologías Digitales</option>
+                <option value="Maestría en Data Science">Maestría en Data Science</option>
+                <option value="MBA en Innovación y Tecnología">MBA en Innovación y Tecnología</option>
+                <option value="Bootcamp Desarrollo Web Full Stack">Bootcamp Desarrollo Web Full Stack</option>
+              </select>
+              <label for="lead-program" class="floating-label">Programa de Interés</label>
+              <div class="invalid-feedback" id="program-error">Por favor selecciona un programa académico.</div>
+            </div>
+
+            <!-- Consent Checkbox -->
+            <div class="form-checkbox-group">
+              <input type="checkbox" id="lead-consent" class="form-checkbox" required>
+              <label for="lead-consent" class="checkbox-label">
+                Acepto la <a href="#" class="privacy-link">política de tratamiento de datos personales</a> y autorizo el contacto para fines académicos e informativos.
+              </label>
+              <div class="invalid-feedback" id="consent-error">Debes aceptar las condiciones de tratamiento de datos.</div>
+            </div>
+
+            <!-- CSRF Token Mock -->
+            <input type="hidden" name="_csrf_token" value="abc123xyz_mock_token">
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+              <span>Enviar Solicitud de Información</span>
+            </button>
+          </form>
+
+          <!-- Form Processing States Overlay (Mock Backend Workflow) -->
+          <div class="form-overlay" id="form-overlay" aria-hidden="true" role="dialog" aria-modal="true">
+            <div class="overlay-content">
+              <!-- Stage 1: DB storage -->
+              <div class="stage-item active" id="stage-db">
+                <div class="spinner-small"></div>
+                <p>Almacenando postulación en la base de datos local para auditoría...</p>
+              </div>
+              <!-- Stage 2: CRM integration -->
+              <div class="stage-item" id="stage-crm">
+                <div class="spinner-small"></div>
+                <p>Despachando payload cifrado hacia el CRM corporativo mediante Webhook seguro...</p>
+              </div>
+              <!-- Stage 3: Email trigger -->
+              <div class="stage-item" id="stage-email">
+                <div class="spinner-small"></div>
+                <p>Activando servidor de mensajería para disparar correo transaccional...</p>
+              </div>
+              <!-- Final State: Success Checkmark -->
+              <div class="success-screen" id="success-screen">
+                <div class="checkmark-wrapper">
+                  <svg class="checkmark-svg" viewBox="0 0 52 52">
+                    <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+                    <path class="checkmark-check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                  </svg>
+                </div>
+                <h3>¡Inscripción Exitosa!</h3>
+                <p>Tu solicitud ha sido procesada correctamente en todos nuestros sistemas integrados.</p>
+                <p class="secondary-info">Revisa tu bandeja de entrada en <strong id="success-email-display">tu correo</strong>. Te hemos enviado la guía detallada de admisiones 2026.</p>
+                <button class="btn btn-primary btn-sm btn-overlay-close" id="overlay-close-btn">Volver al Portal</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-grid">
+        <!-- Logo and Info -->
+        <div class="footer-brand">
+          <div class="logo-container logo-light">
+            <div class="logo-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
+              </svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-title">UNIVERSIDAD</span>
+              <span class="logo-subtitle">DEL FUTURO</span>
+            </div>
+          </div>
+          <p class="footer-desc">Una institución educativa enfocada en formar los líderes del ecosistema digital, científico e innovador.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook institucional">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="X (Twitter) institucional">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn institucional">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram institucional">
+              <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Area 1 -->
+        <div class="footer-links-col">
+          <h3>Ecosistema</h3>
+          <ul>
+            <li><a href="#programs-section">Programas de Grado</a></li>
+            <li><a href="#programs-section">Postgrados y MBAs</a></li>
+            <li><a href="#programs-section">Educación Ejecutiva</a></li>
+            <li><a href="#">Becas y Ayuda Financiera</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Area 2 -->
+        <div class="footer-links-col">
+          <h3>La Universidad</h3>
+          <ul>
+            <li><a href="#">Investigación & Innovación</a></li>
+            <li><a href="#">Directorio de Autoridades</a></li>
+            <li><a href="#">Bolsa de Empleo (Alumni)</a></li>
+            <li><a href="#">Noticias del Campus</a></li>
+          </ul>
+        </div>
+
+        <!-- Fake Interactive Map Block -->
+        <div class="footer-map-col">
+          <h3>Ubicación del Campus</h3>
+          <div class="map-placeholder">
+            <div class="map-glow"></div>
+            <svg viewBox="0 0 200 100" class="map-svg-mock" aria-label="Mapa simplificado de localización">
+              <!-- Abstract stylized map grid lines -->
+              <line x1="10" y1="10" x2="190" y2="10" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line x1="10" y1="40" x2="190" y2="40" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line x1="10" y1="70" x2="190" y2="70" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line x1="40" y1="10" x2="40" y2="90" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line x1="110" y1="10" x2="110" y2="90" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line x1="160" y1="10" x2="160" y2="90" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <!-- Campus buildings -->
+              <rect x="55" y="25" width="40" height="30" rx="3" fill="#d4af37" fill-opacity="0.25" stroke="#d4af37" stroke-width="1"/>
+              <circle cx="135" cy="55" r="12" fill="#3b82f6" fill-opacity="0.2" stroke="#3b82f6" stroke-width="1"/>
+              <circle cx="75" cy="40" r="3" fill="#ffffff"/>
+            </svg>
+            <div class="map-caption">
+              <span>Av. de la Innovación 404, Campus Tecnológico.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Legal and bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Universidad del Futuro. Todos los derechos reservados.</p>
+        <div class="footer-legal-links">
+          <a href="#">Políticas de Privacidad</a>
+          <a href="#">Términos de Servicio</a>
+          <a href="#">Accesibilidad Web</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Link to app script -->
+  <script src="js/app.js"></script>
+</body>
+</html>
